@@ -1,9 +1,9 @@
 # Architecture
 
-> Documentation snapshot from [docs/ARCHITECTURE.md](https://github.com/DasCondor/kubefactory/blob/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/ARCHITECTURE.md) at commit [`a7a1dc6`](https://github.com/DasCondor/kubefactory/commit/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/ARCHITECTURE.md) for updates.
+> Documentation snapshot from [docs/ARCHITECTURE.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/ARCHITECTURE.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/ARCHITECTURE.md) for updates.
 
 
-<sub>[KubeFactory](https://github.com/DasCondor/kubefactory/wiki/Home) · [All docs](https://github.com/DasCondor/kubefactory/wiki/Documentation-Index#-docs-by-topic) · [2.0.0-beta.1 pre-release](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.1) · [Known limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations)</sub>
+<sub>[KubeFactory](https://github.com/DasCondor/kubefactory/wiki/Home) · [All docs](https://github.com/DasCondor/kubefactory/wiki/Documentation-Index#-docs-by-topic) · [2.0.0-beta.2 pre-release](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.2) · [Known limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations)</sub>
 
 KubeFactory is two programs: the game (Godot 4.3, GDScript) and a small native
 companion (`kf-agent`, Go) that the game starts and talks to over a pipe. It

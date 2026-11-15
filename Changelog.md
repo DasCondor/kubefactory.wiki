@@ -1,11 +1,48 @@
 # Changelog
 
-> Documentation snapshot from [docs/CHANGELOG.md](https://github.com/DasCondor/kubefactory/blob/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/CHANGELOG.md) at commit [`a7a1dc6`](https://github.com/DasCondor/kubefactory/commit/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/CHANGELOG.md) for updates.
+> Documentation snapshot from [docs/CHANGELOG.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/CHANGELOG.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/CHANGELOG.md) for updates.
 
 
-<sub>[KubeFactory](https://github.com/DasCondor/kubefactory/wiki/Home) · [All docs](https://github.com/DasCondor/kubefactory/wiki/Documentation-Index#-docs-by-topic) · [2.0.0-beta.1 pre-release](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.1) · [Known limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations)</sub>
+<sub>[KubeFactory](https://github.com/DasCondor/kubefactory/wiki/Home) · [All docs](https://github.com/DasCondor/kubefactory/wiki/Documentation-Index#-docs-by-topic) · [2.0.0-beta.2 pre-release](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.2) · [Known limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations)</sub>
 
-## Unreleased
+## 2.0.0-beta.2 (2026-11-15)
+
+A beta: not a stable release. Everything since beta.1 is below: phone menus,
+the browser's High preset fixed on the site, Service pipelines, the Jellyfin +
+VPN stack with VPN tunnels, the text editor, free Windows signing (wired, not
+active yet), and fixes.
+
+### Not fully supported or tested
+
+Status words as everywhere: **verified live** (real infrastructure),
+**verified in simulation**, **not tested**.
+
+| Feature | Status | What is missing |
+|---|---|---|
+| Windows code signing (SignPath Foundation) | wired, **not active** | needs SignPath's approval and two settings ([CODE_SIGNING](https://github.com/DasCondor/kubefactory/wiki/Code-Signing)); these packages are unsigned |
+| macOS packages | startup smoke test on Apple Silicon only | not played on a Mac; Intel untested; not notarized |
+| Linux packages | headless in a container | not played on a Linux desktop with a GPU |
+| Provider, AI and Komodo keys on Linux and macOS | **unsupported** | refused there (Windows' protection only); never stored in the clear |
+| Foreman with an AI provider | verified in simulation (mock) | no real Ollama, LM Studio, OpenAI or Claude |
+| Komodo | requests checked against a real Core 2.3.4 by a contributor | not played against a real Core; the 2.3 name and its fallback tested on stand-ins only |
+| Cloud Kubernetes (EKS, AKS, GKE), Rancher, OpenShift | **not tested** | k3s reported working by a user, not tested here |
+| Metrics API figures (Gauge, Metrics view) | **not tested** | only "no metrics API" seen live |
+| Server mode | verified in simulation (one machine, `ws://`) | `wss://` and a second machine |
+| Physical controller | simulated input only | dead zone and speeds not tuned on a real pad |
+| Phone and tablet menus | verified in simulation at phone and tablet sizes | not yet tried on a real iPhone or Android phone |
+| Browser High preset | verified on the deployed site (desktop browser) | not measured on phones |
+| Service pipelines | verified in simulation, all presets | built from **V2** library models ("legacy geometry"); not reviewed piece by piece for clipping |
+| VPN tunnels: inside and outside addresses | verified live on throw-away stand-in containers | not with a real VPN account; outside address **not read on Kubernetes** or through the read-only Docker proxy |
+| VPN "Check now" | **not tested** against a real VPN | asks ipinfo.io from inside the container, on request |
+| VPN images other than Gluetun | recognised by name and settings from their docs | only Gluetun and a binhex-style stand-in were run |
+| Porter's Jellyfin + VPN stack | Compose checked with `docker compose config`, Kubernetes file parsed | never run with a real VPN account |
+| Text editor | verified in simulation with real key events | Vim and Nano are everyday subsets (no counts, visual mode, macros); YAML is saved unchecked; the System theme falls back to dark where Godot cannot read it |
+| Storage inspection on distroless images | **not tested** | |
+| LiveView through a Kubernetes port-forward | **not tested** | port-forward itself verified live |
+| Tautulli stream counts | verified in simulation | needs a Plex server playing something |
+| Backend plugins | verified with the example plugin only | |
+
+The full list, with details, is in [KNOWN_LIMITATIONS.md](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations).
 
 ### Fixed
 - **Menus on phones are readable.** The browser demo now switches to touch
@@ -34,6 +71,9 @@
   of the connection is locked. Test: `tests/live/remote_switch_test.gd`.
 
 ### Changed
+- **VPN pipes are direct:** a container using a VPN's network is piped
+  straight across to it, and a Kubernetes VPN sidecar is drawn as its own unit
+  on the pod's roof, piped into the machine it carries.
 - **Services are pipelines.** Where the model library is in use (desktop, and
   the browser's High preset), the belts from a Service's depot to its pods are
   built from the library's pipe kit: tinted pipe runs with steel flanges, a
@@ -48,6 +88,20 @@
   behaviour) and **Cancel**. Nothing changes until you choose.
 
 ### Added
+- **A text editor** (Esc > Text editor): KubeFactory's settings files and
+  Porter's app setups, and a container's file read-only from the storage
+  browser. Light, dark or System theme (the default), line numbers, wrap,
+  font size, find / replace, go to line, line tools, and Standard, Vim or
+  Nano keys. JSON is checked before saving, the old file is kept as .bak,
+  unsaved changes are asked about, and files that hold credentials are not
+  offered. Test: `tests/live/editor_test.gd`.
+- **More VPN images** are recognised: transmission-openvpn, binhex `*vpn` and
+  hotio images with their VPN on, the OpenVPN and WireGuard clients, NordVPN,
+  ExpressVPN, Surfshark, PIA and Proton VPN clients and Cloudflare WARP, next to
+  Gluetun. **Check now** asks the outside address from inside a VPN's tunnel,
+  on request.
+- **Esc > VPN tunnels:** every VPN with both sides, Check now, Go there, and
+  the downloaders that are not behind a VPN.
 - **Porter's "Media server: Jellyfin + VPN".** Seerr → Radarr / Sonarr →
   Prowlarr → Deluge behind Gluetun → Jellyfin, as Compose and Kubernetes
   files (`apps/media-vpn.*`). The VPN account stays in `apps/vpn.env` or a

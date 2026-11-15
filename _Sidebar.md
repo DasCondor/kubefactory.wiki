@@ -12,6 +12,7 @@
 - [Krew and Foreman](Krew-and-Foreman)
 - [Porter and Bob](Porter-and-Bob)
 - [VPN gateways](VPN-Gateways)
+- [Text editor](Text-Editor)
 - [Logs](Logs)
 - [Teams](Teams)
 - [Administration](Administration)

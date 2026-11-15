@@ -1,6 +1,6 @@
 # Factory and controls
 
-> Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/README.md) at commit [`a7a1dc6`](https://github.com/DasCondor/kubefactory/commit/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
+> Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/README.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
 
 ## 👀 What you see
 
@@ -9,7 +9,7 @@ up): node platforms, every machine as a dot in its health colour (failing
 ones pulse), the HUB, the cluster gates, Bob, Porter, Gauge, Foreman and the
 Krew's stations. `N` or the pause menu shows and hides it.
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/minimap.webp" width="100%" alt="The minimap, bottom left">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/minimap.webp" width="100%" alt="The minimap, bottom left">
 <p align="center"><i>The minimap turns with you; failing machines pulse.</i></p>
 
 | In the game | In the cluster |
@@ -43,7 +43,7 @@ tier colours mark every button in the panels.
 | 5 | Dismantler | Mk.4 Destructive | hold: delete the pod |
 | 6 | Demolisher | Mk.5 Critical | long hold: delete the whole workload, or drain the node |
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/dismantler.webp" width="100%" alt="Holding the Mk.4 Dismantler on a pod">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/dismantler.webp" width="100%" alt="Holding the Mk.4 Dismantler on a pod">
 <p align="center"><i>Hold to act: stronger tools take longer.</i></p>
 
 Other keys: WASD, Shift sprint, Space jump (double-tap for hoverpack, Ctrl to
@@ -72,7 +72,7 @@ Everything is set in the game and saved as you change it; no files to edit.
   colour blindness (Okabe-Ito colours) and a high-contrast one. They change
   lamps, alarm beams, findings and tool tiers; every status is also written.
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/settings.webp" width="100%" alt="Settings: every key rebindable">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/settings.webp" width="100%" alt="Settings: every key rebindable">
 <p align="center"><i>Settings: keys, controller, field of view, interface size and colour palettes.</i></p>
 
 ## 🎨 Graphics presets
@@ -109,11 +109,11 @@ How the recommendation is made: the GPU's name and type, memory and CPU threads
 mid-range discrete GPUs Enhanced, high-end ones Ultra, stepping down a level
 under 16 GB of memory or 8 threads.
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/presets.webp" width="100%" alt="Standard, Enhanced and Ultra side by side: spawn, overview, a platform, and the same panel on each">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/presets.webp" width="100%" alt="Standard, Enhanced and Ultra side by side: spawn, overview, a platform, and the same panel on each">
 <p align="center"><i>Standard, Enhanced and Ultra side by side.</i></p>
 
 Close-ups of machines, the yard and the skyline are in
-[docs/presets-detail.webp](https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/presets-detail.webp).
+[docs/presets-detail.webp](https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/presets-detail.webp).
 
 Measured against the last release in [docs/BENCHMARK.md](https://github.com/DasCondor/kubefactory/wiki/Graphics-Benchmark);
 `tools\bench.ps1` reruns it on your machine.

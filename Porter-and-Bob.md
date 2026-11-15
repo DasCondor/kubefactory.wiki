@@ -1,6 +1,6 @@
 # Porter and Bob
 
-> Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/README.md) at commit [`a7a1dc6`](https://github.com/DasCondor/kubefactory/commit/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
+> Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/README.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
 
 ## 🤖 Porter, the Portainer dock worker
 
@@ -22,7 +22,7 @@ Beside the HUB stands Porter, a crane-backed robot. Press E to talk. He can:
   Portainer address and an API key in `portainer.json` and its own template
   list shows up as "My Portainer server".
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/porter.webp" width="100%" alt="Porter, the Portainer dock robot">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/porter.webp" width="100%" alt="Porter, the Portainer dock robot">
 <p align="center"><i>Porter builds complete app setups and installs from app lists.</i></p>
 
 His three big setups:
@@ -60,10 +60,10 @@ Press E on Bob (or his stall) for the full list. For every job he gives:
 | Node cordoned | Mk.2 uncordon |
 | Pod running but restarted 5+ times | a warning to look at before it gets worse |
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/bob-stand.webp" width="100%" alt="Bob at his repair stand, with the fix list on the board behind him">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/bob-stand.webp" width="100%" alt="Bob at his repair stand, with the fix list on the board behind him">
 <p align="center"><i>Bob's repair stand: the board lists what is broken, and he has something to say about it.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/bob.webp" width="100%" alt="Bob's fix list">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/bob.webp" width="100%" alt="Bob's fix list">
 <p align="center"><i>His fix list: what is broken, why, and what to do.</i></p>
 
 He also has opinions. Walk up to him and he greets you with a zinger about your
@@ -88,7 +88,7 @@ settings, Secrets and tables, out of memory, full disks, wrong architecture or
 start command, unpullable images, failed mounts and scheduling, probe failures,
 stack traces, and what exit codes 1, 2, 126, 127, 137, 139 and 143 mean.
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/bob-case.webp" width="100%" alt="Bob's case file: the log lines that matter on a build that ran out of memory">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/bob-case.webp" width="100%" alt="Bob's case file: the log lines that matter on a build that ran out of memory">
 <p align="center"><i>Bob 2.0 reads the log: the line that killed it, what it means, what to do.</i></p>
 
 **Optional settings** live in `bob.json` next to the game (`config\bob.json` from source). Every key is

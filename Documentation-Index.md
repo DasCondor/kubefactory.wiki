@@ -1,11 +1,13 @@
 # Documentation index
 
-> Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/README.md) at commit [`a7a1dc6`](https://github.com/DasCondor/kubefactory/commit/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
+> Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/README.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
 
 ## 📚 Docs by topic
 
 | Topic | Read |
 |---|---|
+| Text editor: themes, line numbers, Standard / Vim / Nano keys | [Text editor](https://github.com/DasCondor/kubefactory/wiki/Text-Editor#-text-editor-esc--text-editor) |
+| VPN tunnels: both sides, recognised VPN images | [VPN gateways](https://github.com/DasCondor/kubefactory/wiki/VPN-Gateways#vpn-gateways-both-sides-of-the-tunnel) · [limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations#vpn-gateways) |
 | The Krew: Bob, Gauge, Sentinel, Scout, Scrappy, Archie, Forge, Blueprint | [The Krew](https://github.com/DasCondor/kubefactory/wiki/Krew-and-Foreman#the-krew-operations-center-key-k) · [Gauge](https://github.com/DasCondor/kubefactory/wiki/Storage-and-Machine-Screens#gauge-the-resource-desk) · [Bob 2.0](https://github.com/DasCondor/kubefactory/wiki/Bob-Design-Notes) |
 | Foreman and AI providers (Ollama, LM Studio, OpenAI, Claude, custom) | [Foreman](https://github.com/DasCondor/kubefactory/wiki/Krew-and-Foreman#foreman-incidents-and-plain-language-questions-key-h) · [Security](https://github.com/DasCondor/kubefactory/wiki/Security) |
 | Docker hosts, read-only and without root | [DOCKER_HOSTS](https://github.com/DasCondor/kubefactory/wiki/Docker-Hosts) · [limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations#docker-hosts) |
@@ -15,7 +17,7 @@
 | Graphics presets, including the browser's High preset | [Graphics presets](https://github.com/DasCondor/kubefactory/wiki/Factory-and-Controls#-graphics-presets) · [Browser demo](https://github.com/DasCondor/kubefactory/wiki/Getting-Started#-play-in-the-browser-sandbox-demo) · [Benchmark](https://github.com/DasCondor/kubefactory/wiki/Graphics-Benchmark) |
 | Linux and macOS builds, signed releases | [Download](https://github.com/DasCondor/kubefactory/wiki/Getting-Started#-download) · [limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations#linux-and-macos) |
 | Server mode | [SERVER](https://github.com/DasCondor/kubefactory/wiki/Server-Mode) · [Teams](https://github.com/DasCondor/kubefactory/wiki/Teams#-teams-multi-user) |
-| Backend plugins | [PLUGINS](https://github.com/DasCondor/kubefactory/wiki/Backend-Plugins) · [example plugin](https://github.com/DasCondor/kubefactory/tree/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/examples/plugins/static-world) |
+| Backend plugins | [PLUGINS](https://github.com/DasCondor/kubefactory/wiki/Backend-Plugins) · [example plugin](https://github.com/DasCondor/kubefactory/tree/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/examples/plugins/static-world) |
 | Contributing | [CONTRIBUTING](https://github.com/DasCondor/kubefactory/wiki/Contributing) · [Architecture](https://github.com/DasCondor/kubefactory/wiki/Architecture) |
 | Releases and what changed | [CHANGELOG](https://github.com/DasCondor/kubefactory/wiki/Changelog) · [Releases](https://github.com/DasCondor/kubefactory/releases) |
 | Signed releases | [CODE_SIGNING](https://github.com/DasCondor/kubefactory/wiki/Code-Signing) · [Download](https://github.com/DasCondor/kubefactory/wiki/Getting-Started#-download) |

@@ -1,6 +1,6 @@
 # Teams
 
-> Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/README.md) at commit [`a7a1dc6`](https://github.com/DasCondor/kubefactory/commit/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
+> Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/README.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
 
 ## 👥 Teams (multi-user)
 
@@ -16,5 +16,5 @@ require typing the target's name. See **[ADMIN.md](https://github.com/DasCondor/
 creates two test logins on the dev cluster so you can try it in three windows.
 `tools\package.ps1` builds a zip to hand out.
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/multiuser.webp" width="100%" alt="Two other players shown as robot avatars">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/multiuser.webp" width="100%" alt="Two other players shown as robot avatars">
 <p align="center"><i>Other people on the cluster appear as avatars.</i></p>

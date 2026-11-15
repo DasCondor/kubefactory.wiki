@@ -1,6 +1,6 @@
 # Overview
 
-> Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/README.md) at commit [`a7a1dc6`](https://github.com/DasCondor/kubefactory/commit/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
+> Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/README.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
 
 ## ✨ Why use it
 
@@ -23,34 +23,34 @@
 
 ## 📸 A quick tour
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/overview.webp" width="100%" alt="Overview of a simulated cluster with an alarm beam over a failing pod">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/overview.webp" width="100%" alt="Overview of a simulated cluster with an alarm beam over a failing pod">
 <p align="center"><i>Nodes are platforms, pods are machines; a red beam marks a failing pod from anywhere in the yard.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/machines.webp" width="100%" alt="A database machine: type plate, the pod's real name with its icon, and its screen">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/machines.webp" width="100%" alt="A database machine: type plate, the pod's real name with its icon, and its screen">
 <p align="center"><i>Every machine says what it is: a type plate, the real pod name with an icon for what it runs, and a screen.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/screens.webp" width="100%" alt="One screen stepping through dashboard, metrics, logs and storage">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/screens.webp" width="100%" alt="One screen stepping through dashboard, metrics, logs and storage">
 <p align="center"><i>One screen, four views: dashboard, metrics, logs and storage. <code>R</code> steps through them.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/storage.webp" width="100%" alt="A machine with its storage door open and the file browser beside it">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/storage.webp" width="100%" alt="A machine with its storage door open and the file browser beside it">
 <p align="center"><i>Open a machine's door (<code>F</code>) to browse its volumes, read-only.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/tools.webp" width="100%" alt="The six handheld tools, each with its own display">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/tools.webp" width="100%" alt="The six handheld tools, each with its own display">
 <p align="center"><i>Six tools, five tiers. Each one's display shows what it is pointed at and what the trigger would do.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/confirm.webp" width="100%" alt="Typed confirmation before deleting a workload">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/confirm.webp" width="100%" alt="Typed confirmation before deleting a workload">
 <p align="center"><i>The strongest actions make you type the target's name.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/connect.webp" width="100%" alt="The connection wizard listing kubeconfig contexts">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/connect.webp" width="100%" alt="The connection wizard listing kubeconfig contexts">
 <p align="center"><i>Connect with a kubeconfig, no <code>kubectl</code> needed.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/datapad.webp" width="100%" alt="The datapad showing cluster warning events as a ledger">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/datapad.webp" width="100%" alt="The datapad showing cluster warning events as a ledger">
 <p align="center"><i>The datapad: pod logs, cluster events and the audit ledger.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/demos.webp" width="100%" alt="The demo chooser">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/demos.webp" width="100%" alt="The demo chooser">
 <p align="center"><i>Four simulated demo worlds to try everything safely.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/demo-media.webp" width="100%" alt="The media suite demo: Plex, the arr apps and Grafana all running">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/demo-media.webp" width="100%" alt="The media suite demo: Plex, the arr apps and Grafana all running">
 <p align="center"><i>The media suite world: Plex, Sonarr, Radarr, Jackett and friends, all healthy.</i></p>
 
 ## 📱 On a phone or tablet (browser demo)
@@ -76,7 +76,7 @@ Add `?touch=1` to the address to force the controls on, `?touch=0` to keep
 them off on a laptop with a touch screen. The browser demo is the simulation
 only, and says so on screen the whole time.
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/mobile.webp" width="100%" alt="Touch controls in landscape and portrait, and a machine's screen opened full size">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/mobile.webp" width="100%" alt="Touch controls in landscape and portrait, and a machine's screen opened full size">
 
 Checked at phone and tablet sizes; the latest menu changes have not yet been
 tried on a real iPhone or Android phone. See
@@ -94,7 +94,7 @@ report a problem.
 
 ## 📄 License
 
-MIT, see [LICENSE](https://github.com/DasCondor/kubefactory/blob/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/LICENSE). KubeFactory is built with the Godot Engine (MIT);
+MIT, see [LICENSE](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/LICENSE). KubeFactory is built with the Godot Engine (MIT);
 notices for it and for the third-party names used are in
 [THIRDPARTY.md](https://github.com/DasCondor/kubefactory/wiki/Third-Party-Notices). KubeFactory is an independent project and is
 not affiliated with Kubernetes, Portainer, Docker or any cloud provider.
@@ -102,6 +102,6 @@ not affiliated with Kubernetes, Portainer, Docker or any cloud provider.
 ## ☕ Support development
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/.github/dascondor-logo.png" alt="DasCondor logo" width="64" height="64"><br>
+  <img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/.github/dascondor-logo.png" alt="DasCondor logo" width="64" height="64"><br>
   If this project was useful to you, you can <a href="https://buymeacoffee.com/dascondor">buy me a coffee</a> to support future work. Contributions are voluntary.
 </p>

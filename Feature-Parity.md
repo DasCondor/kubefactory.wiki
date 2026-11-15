@@ -1,9 +1,9 @@
 # Feature parity
 
-> Documentation snapshot from [docs/FEATURE_PARITY.md](https://github.com/DasCondor/kubefactory/blob/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/FEATURE_PARITY.md) at commit [`a7a1dc6`](https://github.com/DasCondor/kubefactory/commit/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/FEATURE_PARITY.md) for updates.
+> Documentation snapshot from [docs/FEATURE_PARITY.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/FEATURE_PARITY.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/FEATURE_PARITY.md) for updates.
 
 
-<sub>[KubeFactory](https://github.com/DasCondor/kubefactory/wiki/Home) · [All docs](https://github.com/DasCondor/kubefactory/wiki/Documentation-Index#-docs-by-topic) · [2.0.0-beta.1 pre-release](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.1) · [Known limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations)</sub>
+<sub>[KubeFactory](https://github.com/DasCondor/kubefactory/wiki/Home) · [All docs](https://github.com/DasCondor/kubefactory/wiki/Documentation-Index#-docs-by-topic) · [2.0.0-beta.2 pre-release](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.2) · [Known limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations)</sub>
 
 Two questions: does 2.0 still do everything 1.0.1 did, and how much of the 2.0
 handoff is in?
@@ -99,7 +99,7 @@ Nothing was removed. `--kubectl-cli` selects the 1.0.1 Kubernetes path.
 | | Multiplayer beyond 1.0.1 presence | unsupported |
 | 12 Verification | Unit tests (GDScript, Go), model audit, screenshot runs | done; the tests are in `tests/` and `agent/*_test.go` |
 | | Live acceptance tests, large-scale benchmarks | kind and Docker tests completed; clean-machine, cloud and large-scale tests not completed |
-| 13 Distribution | Windows, Linux and macOS packages with companion and models | published in [2.0.0-beta.1](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.1); packages have SHA-256 checksums and build-provenance attestations |
+| 13 Distribution | Windows, Linux and macOS packages with companion and models | published in [2.0.0-beta.1](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.1) and [2.0.0-beta.2](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.2); packages have SHA-256 checksums and build-provenance attestations |
 | | Platform code signing | macOS is ad-hoc signed; publisher signing and macOS notarization are unavailable |
 
 ## Remaining verification before a stable release

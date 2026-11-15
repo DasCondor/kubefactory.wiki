@@ -1,6 +1,6 @@
 # Getting started
 
-> Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/README.md) at commit [`a7a1dc6`](https://github.com/DasCondor/kubefactory/commit/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
+> Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/README.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
 
 ## 🌐 Play in the browser (sandbox demo)
 
@@ -44,22 +44,22 @@ Kubernetes simulations (EKS, AKS, GKE, Rancher) are still at the cluster gates.
 
 ## 📥 Download
 
-**[2.0.0-beta.1](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.1)** is the current pre-release. The latest stable build
+**[2.0.0-beta.2](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.2)** is the current pre-release. The latest stable build
 (1.0.1, Windows only) and every earlier version are on the
 [Releases page](https://github.com/DasCondor/kubefactory/releases).
 
 | Platform | Download | Start it |
 |---|---|---|
-| Windows | [**.zip**, 59 MB](https://github.com/DasCondor/kubefactory/releases/download/v2.0.0-beta.1/KubeFactory-2.0.0-beta.1-win64.zip) | `install.ps1` or `KubeFactory.exe` |
-| Linux x86_64 | [**.tar.gz**, 51 MB](https://github.com/DasCondor/kubefactory/releases/download/v2.0.0-beta.1/KubeFactory-2.0.0-beta.1-linux-x86_64.tar.gz) | `./KubeFactory.x86_64` |
-| macOS (Apple Silicon, Intel) | [**.zip**, 91 MB](https://github.com/DasCondor/kubefactory/releases/download/v2.0.0-beta.1/KubeFactory-2.0.0-beta.1-macos.zip) | `KubeFactory.app` (below) |
+| Windows | [**.zip**, 59 MB](https://github.com/DasCondor/kubefactory/releases/download/v2.0.0-beta.2/KubeFactory-2.0.0-beta.2-win64.zip) | `install.ps1` or `KubeFactory.exe` |
+| Linux x86_64 | [**.tar.gz**, 51 MB](https://github.com/DasCondor/kubefactory/releases/download/v2.0.0-beta.2/KubeFactory-2.0.0-beta.2-linux-x86_64.tar.gz) | `./KubeFactory.x86_64` |
+| macOS (Apple Silicon, Intel) | [**.zip**, 91 MB](https://github.com/DasCondor/kubefactory/releases/download/v2.0.0-beta.2/KubeFactory-2.0.0-beta.2-macos.zip) | `KubeFactory.app` (below) |
 
 **Checking a download.** Every package has a `.sha256`, the release has one
 `SHA256SUMS`, and every package carries a signed build-provenance attestation
 that ties it to this repository's release workflow and the exact commit:
 
 ```bash
-gh attestation verify KubeFactory-2.0.0-beta.1-linux-x86_64.tar.gz -R DasCondor/kubefactory
+gh attestation verify KubeFactory-2.0.0-beta.2-linux-x86_64.tar.gz -R DasCondor/kubefactory
 ```
 
 None of the packages is signed with a Windows or Apple developer identity yet.
@@ -70,7 +70,7 @@ ad-hoc signed but not notarized, so Gatekeeper blocks a downloaded copy until
 you clear the quarantine flag on the unpacked folder:
 
 ```bash
-xattr -dr com.apple.quarantine KubeFactory-2.0.0-beta.1-macos
+xattr -dr com.apple.quarantine KubeFactory-2.0.0-beta.2-macos
 ```
 
 ## 📦 Install (release build)

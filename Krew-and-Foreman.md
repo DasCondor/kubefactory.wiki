@@ -1,6 +1,6 @@
 # The Krew and Foreman
 
-> Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/README.md) at commit [`a7a1dc6`](https://github.com/DasCondor/kubefactory/commit/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
+> Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/README.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
 
 ### The Krew: operations center (key `K`)
 
@@ -36,25 +36,25 @@ shows the condition is gone. Findings in system namespaces are lowered one
 level. The board exports to Markdown or JSON in the log folder. Demo findings
 are marked **SIMULATED**.
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/krew-stations.webp" width="100%" alt="The Krew's stations">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/krew-stations.webp" width="100%" alt="The Krew's stations">
 <p align="center"><i>The Krew's stations past Gauge's desk.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/krew-stations-browser.webp" width="100%" alt="The same stations as the browser build draws them">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/krew-stations-browser.webp" width="100%" alt="The same stations as the browser build draws them">
 <p align="center"><i>The same stations as the browser build draws them.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/web-high.webp" width="100%" alt="The browser's High preset: the library models on the same renderer">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/web-high.webp" width="100%" alt="The browser's High preset: the library models on the same renderer">
 <p align="center"><i>The browser's High preset: the library models on the same renderer.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/krew-panel.webp" width="100%" alt="Sentinel's findings in the operations center">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/krew-panel.webp" width="100%" alt="Sentinel's findings in the operations center">
 <p align="center"><i>The Krew's board: every finding with its evidence, a proposed fix and its risk.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/krew-scrappy.webp" width="100%" alt="Scrappy's cleanup awaiting approval">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/krew-scrappy.webp" width="100%" alt="Scrappy's cleanup awaiting approval">
 <p align="center"><i>Scrappy's cleanup waits for your approval.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/krew-second-row.webp" width="100%" alt="Archie, Forge and Blueprint in the second row">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/krew-second-row.webp" width="100%" alt="Archie, Forge and Blueprint in the second row">
 <p align="center"><i>Archie, Forge and Blueprint in the second row.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/krew-roster.webp" width="100%" alt="All eight workers on the board">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/krew-roster.webp" width="100%" alt="All eight workers on the board">
 <p align="center"><i>All eight workers on the board.</i></p>
 
 ### Foreman: incidents and plain-language questions (key `H`)
@@ -85,11 +85,11 @@ changes to that provider's model.
   the game's files or logs. If the provider stops answering, Foreman says so and
   offers the rules; he never switches to another provider by himself.
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/foreman-station.webp" width="100%" alt="Foreman's desk; his figure follows the chosen provider">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/foreman-station.webp" width="100%" alt="Foreman's desk; his figure follows the chosen provider">
 <p align="center"><i>Foreman's desk; his figure follows the chosen provider.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/foreman-answer.webp" width="100%" alt="An answer with one checked proposal and one refused (test provider, simulated world)">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/foreman-answer.webp" width="100%" alt="An answer with one checked proposal and one refused (test provider, simulated world)">
 <p align="center"><i>An answer with one checked proposal and one refused (test provider, simulated world).</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/foreman-providers.webp" width="100%" alt="Adding an AI provider">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/foreman-providers.webp" width="100%" alt="Adding an AI provider">
 <p align="center"><i>Adding an AI provider.</i></p>

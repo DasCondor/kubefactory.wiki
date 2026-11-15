@@ -1,6 +1,6 @@
 # Storage and machine screens
 
-> Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/README.md) at commit [`a7a1dc6`](https://github.com/DasCondor/kubefactory/commit/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
+> Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/README.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
 
 ## 🚪 Open a machine: storage inspection (key `F`)
 
@@ -40,10 +40,10 @@ Every machine has a screen, and it can show four things:
 - The text under the crosshair now sits below the screen you are reading, and
   floating name labels show only from across the yard.
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/screen-window.webp" width="100%" alt="A machine's log opened full size">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/screen-window.webp" width="100%" alt="A machine's log opened full size">
 <p align="center"><i>Click a screen to open it full size and switch views there.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/demo-grafana.webp" width="100%" alt="The demo's simulated Grafana dashboard, opened full size">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/demo-grafana.webp" width="100%" alt="The demo's simulated Grafana dashboard, opened full size">
 <p align="center"><i>In the demo worlds, Grafana and media screens show simulated content, marked as such.</i></p>
 
 ### Gauge: the resource desk
@@ -57,10 +57,10 @@ read-only and makes no changes; use sustained measurements and workload context
 before adjusting resource settings. You can hide Gauge in the world from the
 pause menu.
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/gauge-station.webp" width="100%" alt="Gauge at the resource desk">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/gauge-station.webp" width="100%" alt="Gauge at the resource desk">
 <p align="center"><i>Gauge at the resource desk.</i></p>
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/a7a1dc61fe5ec86adb791d20dfc92c00686fcda3/docs/gauge-panel.webp" width="100%" alt="Gauge's read-only resource panel">
+<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/gauge-panel.webp" width="100%" alt="Gauge's read-only resource panel">
 <p align="center"><i>Gauge's read-only resource panel.</i></p>
 
 ### Tables
