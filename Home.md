@@ -4,22 +4,19 @@
 
 # KubeFactory wiki
 
-KubeFactory is a first-person factory game for viewing and managing Kubernetes
-clusters and Docker containers. The [browser demo](https://dascondor.github.io/kubefactory/)
-uses simulated data and does not connect to real infrastructure.
+KubeFactory turns Kubernetes pods and Docker containers into machines you can inspect in a first-person factory. The [browser demo](https://dascondor.github.io/kubefactory/) uses simulated clusters. The screenshots and recordings below come from the media demo in this build.
 
-<img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/flythrough.webp" width="100%" alt="Fly-through of a simulated cluster with node platforms, pod machines, service lines and a failing pod's alarm">
+![VPN pipes entering the factory side of the Internet Output station](https://raw.githubusercontent.com/DasCondor/kubefactory/main/docs/wiki/media/vpn-inputs.webp)
 
-Explore your infrastructure as a factory: inspect machines, read logs, deploy
-stacks, and review the Krew's findings. Actions against real infrastructure are
-subject to the connection's permissions and require your approval.
+| Start here | What you can follow |
+| --- | --- |
+| [Media demo](https://github.com/DasCondor/kubefactory/wiki/Media-Demo) | Plex and Jellyfin, app dashboards, failed ports, downloads, and libraries |
+| [VPN gateways](https://github.com/DasCondor/kubefactory/wiki/VPN-Gateways) | One VPN per app or a shared gateway, from the first pipe to the WWW outlet |
+| [Ports and shared disks](https://github.com/DasCondor/kubefactory/wiki/Ports-and-Shared-Disks) | Configured ports, backend readiness, and every container on a shared volume |
+| [Mobile demo](https://github.com/DasCondor/kubefactory/wiki/Mobile-Demo) | Touch controls and switching between portrait and landscape |
 
-> These pages are a snapshot of the repository documentation, not automatically
-> synchronized. Each imported page links to its source and snapshot commit.
-> Check the [current README](https://github.com/DasCondor/kubefactory/blob/main/README.md)
-> and [known limitations](https://github.com/DasCondor/kubefactory/blob/main/docs/KNOWN_LIMITATIONS.md)
-> for updates. The documented 2.0 release is a beta; verification and platform
-> support vary.
+
+The visual guides cover the development build. See [Releases](https://github.com/DasCondor/kubefactory/releases) for versioned builds and the [changelog](Changelog) for verification status.
 
 ## Start here
 

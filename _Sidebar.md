@@ -6,12 +6,17 @@
 - [Connections](Connections)
 - [Factory and controls](Factory-and-Controls)
 
+**Visual guides**
+- [Media demo](Media-Demo)
+- [VPN routes](VPN-Gateways)
+- [Ports and shared disks](Ports-and-Shared-Disks)
+- [Mobile demo](Mobile-Demo)
+
 **Operations**
 - [Storage and screens](Storage-and-Machine-Screens)
 - [LiveView](LiveView)
 - [Krew and Foreman](Krew-and-Foreman)
 - [Porter and Bob](Porter-and-Bob)
-- [VPN gateways](VPN-Gateways)
 - [Text editor](Text-Editor)
 - [Logs](Logs)
 - [Teams](Teams)

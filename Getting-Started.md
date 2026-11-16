@@ -20,6 +20,8 @@ page to capture the mouse; touch devices have
 on-screen controls. It is rebuilt and redeployed on every push to `main` by
 `.github/workflows/pages.yml`.
 
+See the [mobile guide](https://github.com/DasCondor/kubefactory/wiki/Mobile-Demo) for touch controls and what the demo looks like when you turn a phone.
+
 ### Four demo worlds
 
 Start the simulation (the browser demo, the Demo edition, or `--demo`) and you
@@ -36,7 +38,7 @@ in a demo; Porter's bundled app setups remain available.
 | `kubernetes` | Kubernetes cluster | a web shop: frontend, cart, checkout, database, monitoring | checkout crash-loops; one image tag is mistyped |
 | `home-assistant` | Home Assistant | Home Assistant, Mosquitto, Zigbee2MQTT, Z-Wave JS, ESPHome, Node-RED, Frigate, voice (Whisper, Piper), MariaDB, InfluxDB, Grafana | Zigbee2MQTT cannot find its USB stick; one image tag is mistyped |
 | `dev-containers` | Dev containers | a build farm: Gitea, CI server and runners, BuildKit, registry, compile cache, and a dev container each for C++, Rust, Go, Python and Node | a heavy C++ build runs out of memory; one image tag is mistyped |
-| `media` | Media suite | Plex, Overseerr, Sonarr, Radarr, Lidarr, Bazarr, Jackett, Prowlarr, qBittorrent, Tautulli; the Jellyfin stack with Deluge behind a Gluetun VPN; plus Grafana, Prometheus, cAdvisor and node-exporter | nothing: this one shows it all working, VPN tunnel included |
+| `media` | [Media suite](https://github.com/DasCondor/kubefactory/wiki/Media-Demo) | Plex, Jellyfin, shared and dedicated VPN gateways, Heimdall, and monitoring | `library-check` has a sample image-pull failure and an unavailable service port |
 
 The broken ones are there for Bob: ask him to read the log and he finds the
 missing `/dev/ttyUSB0` or the compiler killed for memory. The cloud-flavoured

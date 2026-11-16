@@ -2,6 +2,10 @@
 
 > Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/README.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
 
+## Ports and shared volumes
+
+The [illustrated ports and shared-disk guide](https://github.com/DasCondor/kubefactory/wiki/Ports-and-Shared-Disks) shows the dashboard tabs, readiness, and the containers sharing each backing volume.
+
 ## 🚪 Open a machine: storage inspection (key `F`)
 
 Machines that have a door open it. Inside are the pod's volumes as drawers.

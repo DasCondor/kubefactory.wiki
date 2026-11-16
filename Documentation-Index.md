@@ -7,7 +7,7 @@
 | Topic | Read |
 |---|---|
 | Text editor: themes, line numbers, Standard / Vim / Nano keys | [Text editor](https://github.com/DasCondor/kubefactory/wiki/Text-Editor#-text-editor-esc--text-editor) |
-| VPN tunnels: both sides, recognised VPN images | [VPN gateways](https://github.com/DasCondor/kubefactory/wiki/VPN-Gateways#vpn-gateways-both-sides-of-the-tunnel) · [limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations#vpn-gateways) |
+| VPN tunnels, shared gateways and the WWW outlet | [VPN gateways](https://github.com/DasCondor/kubefactory/wiki/VPN-Gateways) · [limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations#vpn-gateways) |
 | The Krew: Bob, Gauge, Sentinel, Scout, Scrappy, Archie, Forge, Blueprint | [The Krew](https://github.com/DasCondor/kubefactory/wiki/Krew-and-Foreman#the-krew-operations-center-key-k) · [Gauge](https://github.com/DasCondor/kubefactory/wiki/Storage-and-Machine-Screens#gauge-the-resource-desk) · [Bob 2.0](https://github.com/DasCondor/kubefactory/wiki/Bob-Design-Notes) |
 | Foreman and AI providers (Ollama, LM Studio, OpenAI, Claude, custom) | [Foreman](https://github.com/DasCondor/kubefactory/wiki/Krew-and-Foreman#foreman-incidents-and-plain-language-questions-key-h) · [Security](https://github.com/DasCondor/kubefactory/wiki/Security) |
 | Docker hosts, read-only and without root | [DOCKER_HOSTS](https://github.com/DasCondor/kubefactory/wiki/Docker-Hosts) · [limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations#docker-hosts) |

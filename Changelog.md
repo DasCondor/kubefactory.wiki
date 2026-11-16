@@ -5,6 +5,59 @@
 
 <sub>[KubeFactory](https://github.com/DasCondor/kubefactory/wiki/Home) · [All docs](https://github.com/DasCondor/kubefactory/wiki/Documentation-Index#-docs-by-topic) · [2.0.0-beta.2 pre-release](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.2) · [Known limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations)</sub>
 
+## Unreleased
+
+### Added
+
+- Every demo machine has a simulated dashboard. The media world's Heimdall
+  directory opens those dashboards and keeps a recent failure list with links
+  to Bob's diagnosis. An image-updater pod offers sample updates with approval.
+- Cluster Codex includes a network and shared-data view and an editable,
+  locally saved flowchart with media and online-shop presets.
+- Ports and Readiness shows configured Service ports and host bindings beside
+  backend readiness. Each demo dashboard has a Ports tab, and app overviews
+  show container state and the app's VPN route.
+- Shared Disk Space lists the containers mounting the same backing volume and
+  reports used and free space once per demo volume. The shared-disk view also
+  appears on demo dashboards.
+- Media demo pipes show app calls, metrics, file imports and VPN egress.
+  In the Jellyfin demo, Sonarr, Radarr, and Prowlarr use a shared Gluetun
+  gateway. The other downloaders and search apps use their own sidecars.
+  Downloads and library data occupy separate simulated claims. Prometheus
+  scrapes a simulated exporter beside Tautulli, which reads playback from Plex.
+- Simulated segments and flowchart nodes support VLAN IDs. Live views display
+  declared VLAN IDs from the `kubefactory.io/vlan-id` annotation and show
+  reported Multus attachments. Live enforcement uses the cluster's own CNI,
+  network policies and VPN configuration. The flowchart saves a local plan.
+- Pipe trunks follow aisles to clear neighboring risers, with slimmer
+  fittings and flow collars. Network filters preserve pipe positions. Pod
+  ports align to machine roofs. Service depots have
+  one pillar for internal Services and two for external Services. The crosshair
+  explains each. The Escape menu scrolls within the viewport.
+- Pod-side pillars sit flush on the platform and identify their container and
+  status when aimed at. Up to four containers per pod have pillars. VPN units
+  are mounted directly to their pod roofs.
+- The bundled media setup includes a Heimdall service. The in-game failure
+  directory and image-update exercise are available in the simulation.
+- **Container logs over a Komodo connection.** A machine's panel, the
+  logging station and Bob read a container's log through Komodo
+  (`GetContainerLog`, still a read request; up to Komodo's 5000 lines).
+  Komodo wants the key's user to have the **Logs** permission on the server
+  on top of Read; without it the panel says so instead of showing nothing.
+  Komodo keeps no events for a container, so that choice says that too.
+  Tests: `agent/komodo_test.go`, `tests/live/komodo_test.gd`.
+
+### Fixed
+
+- VPN pipes enter labeled ports on the factory side of the Internet Output
+  station. One WWW outlet leaves from the public side. The VPN panel lists each
+  gateway's apps and can trace one, several, or all gateways in the factory.
+- Turning a phone cancels held touches and refits the open menu or dashboard.
+  The browser demo uses the browser's default safe area around screen notches.
+
+- Opening a demo leaves the native companion stopped until the operator
+  requests a local feature such as connection discovery or Foreman.
+
 ## 2.0.0-beta.2 (2026-11-15)
 
 A beta: not a stable release. Everything since beta.1 is below: phone menus,

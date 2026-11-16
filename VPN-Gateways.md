@@ -1,38 +1,28 @@
 # VPN gateways
 
-> Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/README.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
+**Esc → VPN tunnels** lists the detected gateways, the apps they carry, and the exit address when reported. Select one or more gateways and choose **Show selected VPN routes**. For a shared gateway, choose an app from **Inspect an app on this VPN** to open its pod. **Show all VPN routes** clears the selection.
 
-> See [VPN gateway limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations#vpn-gateways) before relying on this feature; KubeFactory does not test for leaks.
+The Media suite models two layouts. In `media-vpn`, Sonarr, Radarr, and Prowlarr use the shared `arr-vpn` gateway. Deluge and the protected apps in the `media` namespace use their own Gluetun sidecars.
 
-### VPN gateways: both sides of the tunnel
+## Follow the pipes
 
-A VPN container shows what it changes. A tunnel rises from it with two
-signs: **INSIDE**, by the machine, its addresses on your network and what it
-carries; **OUTSIDE**, at the top of the tunnel, the address the internet sees,
-with the product, provider, VPN type and server countries.
+| Pipe | Where it leads |
+| --- | --- |
+| Purple app feed | From a container or pod to the VPN it uses. Clients of a shared VPN meet at a common riser before the gateway. |
+| Gold tunnel | From a gateway to its labeled **VPN input** on the factory side of the Internet Output station. |
+| Shared gold outlet | From the opposite, public side of the station to **WWW Output**. The individual exit addresses are shown by their input ports. |
 
-- **Docker:** every container that uses a VPN container's network
-  (`network_mode: service:gluetun`) gets a direct pipe straight to it, and its
-  panel says it has no network of its own.
-- **Kubernetes sidecar** (and the demo): the VPN is drawn as its own unit on
-  the pod's roof, piped straight into the machine it carries.
-- **An image with the VPN built in** (transmission-openvpn, binhex's `*vpn`
-  images): the tunnel rises from the machine itself.
+![Three purple app feeds converge on one shared VPN gateway](https://raw.githubusercontent.com/DasCondor/kubefactory/main/docs/wiki/media/shared-vpn.webp)
 
-**Esc > VPN tunnels** lists every VPN with both sides, **Check now**, **Go
-there**, and any downloader (qBittorrent, Deluge, Transmission, SABnzbd...) that
-is **not** behind a VPN. The machine's own panel shows the same under
-**NETWORK**.
+![Fly-by showing the VPN inputs, the public-side WWW outlet, and the selected shared VPN route](https://raw.githubusercontent.com/DasCondor/kubefactory/main/docs/wiki/media/vpn-tour.gif)
 
-Recognised images: Gluetun, the PIA client, transmission-openvpn, binhex `*vpn`
-images (with `VPN_ENABLED=yes`), hotio images (with `VPN_ENABLED=true`), the
-OpenVPN client, LinuxServer WireGuard, NordLynx and the NordVPN clients, the
-ExpressVPN, Surfshark, PIA WireGuard and Proton VPN clients, and Cloudflare
-WARP (`VPN_REGISTRY` in `scripts/kutil.gd`). Only the provider, type and
-countries settings each image documents are read: never keys or passwords.
+[Watch the complete route walkthrough (MP4)](https://raw.githubusercontent.com/DasCondor/kubefactory/main/docs/wiki/media/vpn-tour.mp4) · [See the public side](https://raw.githubusercontent.com/DasCondor/kubefactory/main/docs/wiki/media/www-output.webp)
 
-The outside address: Gluetun records it itself (`/tmp/gluetun/ip`), read with
-the container's own `head` at most once a minute, with no call to the
-internet. For any other VPN, **Check now** asks `ipinfo.io` from **inside** the
-container (so through its tunnel), with its own `wget` or `curl`, only when you
-press it; it is written to the audit log.
+## Read the connection correctly
+
+- Docker containers configured to share a detected VPN container's network appear as clients. A Kubernetes VPN sidecar carries the other containers in its pod. An image with a built-in VPN can have its own tunnel.
+- On a supported live connection, **Check now** makes an explicit exit-IP query from the VPN's network and records the action in the audit log. When available, Gluetun's recorded exit address can also be displayed. Demo exit addresses and routes are simulated.
+- The [VPN image registry](https://github.com/DasCondor/kubefactory/blob/main/scripts/kutil.gd) identifies Gluetun, built-in VPN images such as binhex and transmission-openvpn, and clients including OpenVPN, WireGuard, and Cloudflare WARP. It reads the documented provider, tunnel type, and server-country settings.
+- The view shows detected configuration. Verifying traffic routing, egress isolation, or leak prevention requires tests on the deployed network. See [VPN gateway limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations#vpn-gateways).
+
+[Media demo](https://github.com/DasCondor/kubefactory/wiki/Media-Demo) · [Ports and shared disks](https://github.com/DasCondor/kubefactory/wiki/Ports-and-Shared-Disks)
