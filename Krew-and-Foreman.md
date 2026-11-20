@@ -36,6 +36,26 @@ shows the condition is gone. Findings in system namespaces are lowered one
 level. The board exports to Markdown or JSON in the log folder. Demo findings
 are marked **SIMULATED**.
 
+#### Sentinel's common fixes
+
+Some findings are routine in a media or homelab stack. For these, Sentinel adds a
+**Common fix** (in green) with a Compose and a Kubernetes example under the
+general proposal. It still only proposes.
+
+| Finding | Common fix |
+| --- | --- |
+| A VPN gateway (Gluetun) adds `NET_ADMIN` | Expected: the tunnel needs it. Keep it on the gateway container only; the apps sharing its network get none. The finding is lowered one level and its title says *expected for a VPN gateway*. |
+| A VPN gateway mounts `/dev/net/tun` | Pass it as a device (`devices: [/dev/net/tun:/dev/net/tun]`), not a mounted folder. |
+| A node exporter mounts host folders | Mount `/proc`, `/sys` and `/` read-only. |
+| A media app mounts host folders | Mount only the folder it needs, with the library read-only for players. |
+| Plex, Jellyfin or Emby on the host network | Publish the server port (Plex `32400`, Jellyfin `8096`) and set the server's own address. Keep host networking only if a TV must discover it on its own. |
+| A floating image tag (`latest`) | Pin the version that runs now (LinuxServer images publish one per release) and let the image updater propose the next. |
+
+`NET_ADMIN` on anything that is not a VPN gateway keeps its severity and the
+general advice. The Markdown export includes the common fix.
+
+![Sentinel's findings with a common fix and examples](https://raw.githubusercontent.com/wiki/DasCondor/kubefactory/images/sentinel-common-fixes.webp)
+
 <img src="https://raw.githubusercontent.com/DasCondor/kubefactory/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/krew-stations.webp" width="100%" alt="The Krew's stations">
 <p align="center"><i>The Krew's stations past Gauge's desk.</i></p>
 

@@ -14,6 +14,9 @@ KubeFactory turns Kubernetes pods and Docker containers into machines you can in
 | [VPN gateways](https://github.com/DasCondor/kubefactory/wiki/VPN-Gateways) | One VPN per app or a shared gateway, from the first pipe to the WWW outlet |
 | [Ports and shared disks](https://github.com/DasCondor/kubefactory/wiki/Ports-and-Shared-Disks) | Configured ports, backend readiness, and every container on a shared volume |
 | [Mobile demo](https://github.com/DasCondor/kubefactory/wiki/Mobile-Demo) | Touch controls and switching between portrait and landscape |
+| [Connection whiteboard](https://github.com/DasCondor/kubefactory/wiki/Connection-Whiteboard) | Every container and connection as cards and wires, in every demo world |
+| [Docker media lab](https://github.com/DasCondor/kubefactory/wiki/Docker-Media-Lab) | Plex, Seerr and reporting on Docker, a VPN gatherer on one or two hosts, file sync |
+| [Block builder](https://github.com/DasCondor/kubefactory/wiki/Block-Builder) | Plan a setup as blocks and routes, then export it as Compose or Kubernetes YAML |
 
 
 The visual guides cover the development build. See [Releases](https://github.com/DasCondor/kubefactory/releases) for versioned builds and the [changelog](Changelog) for verification status.
@@ -31,6 +34,7 @@ The visual guides cover the development build. See [Releases](https://github.com
 - [The Krew and Foreman](Krew-and-Foreman) - findings, incidents and optional AI.
 - [Porter and Bob](Porter-and-Bob) - deployments and diagnostics.
 - [VPN gateways](VPN-Gateways) - visualizing VPN tunnels and their limits.
+- [Connection whiteboard](Connection-Whiteboard), [Docker media lab](Docker-Media-Lab) and [Block builder](Block-Builder) - trace, explore and plan setups.
 - [Text editor](Text-Editor) - edit configuration and view container files.
 - [Logs](Logs), [teams](Teams), [server mode](Server-Mode) and [Docker hosts](Docker-Hosts).
 - [Security](Security) and [known limitations](Known-Limitations) - read before connecting real infrastructure.

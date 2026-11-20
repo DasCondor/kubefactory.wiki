@@ -1,6 +1,6 @@
 # Known limitations (2.0)
 
-> Documentation snapshot from [docs/KNOWN_LIMITATIONS.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/KNOWN_LIMITATIONS.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/KNOWN_LIMITATIONS.md) for updates.
+> Documentation snapshot from [docs/KNOWN_LIMITATIONS.md](https://github.com/DasCondor/kubefactory/blob/141668d8ea5432c5cd8459f4956f5495c4bee177/docs/KNOWN_LIMITATIONS.md) at commit [`141668d`](https://github.com/DasCondor/kubefactory/commit/141668d8ea5432c5cd8459f4956f5495c4bee177). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/KNOWN_LIMITATIONS.md) for updates.
 
 
 <sub>[KubeFactory](https://github.com/DasCondor/kubefactory/wiki/Home) · [All docs](https://github.com/DasCondor/kubefactory/wiki/Documentation-Index#-docs-by-topic) · [2.0.0-beta.2 pre-release](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.2) · [Known limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations)</sub>
@@ -80,8 +80,14 @@ What still has to happen before 2.0.0 is in [GO_LIVE_2.0.md](https://github.com/
   against a real Core. Komodo versions with a different API may not connect.
 - Read-only by design: no restart, deploy or removal through KubeFactory.
 - Shown per server, not per Compose stack (container labels are not in
-  Komodo's list); logs, capacity figures and storage doors are not available
-  over a Komodo connection.
+  Komodo's list); capacity figures, events and storage doors are not
+  available over a Komodo connection. Logs are, when the key's user has
+  Komodo's Logs permission on the server (Read alone is refused); stdout and
+  stderr come apart from Komodo, so a container that writes to both shows
+  stdout first, then stderr, not interleaved.
+- **Logs were checked in the game against a real Komodo Core 2.3.4** by a
+  contributor (Linux build, four servers, 119 containers, four containers'
+  logs in the machine panel).
 
 ## Linux and macOS
 

@@ -8,6 +8,9 @@
 
 **Visual guides**
 - [Media demo](Media-Demo)
+- [Docker media lab](Docker-Media-Lab)
+- [Connection whiteboard](Connection-Whiteboard)
+- [Block builder](Block-Builder)
 - [VPN routes](VPN-Gateways)
 - [Ports and shared disks](Ports-and-Shared-Disks)
 - [Mobile demo](Mobile-Demo)

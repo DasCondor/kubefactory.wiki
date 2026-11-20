@@ -1,19 +1,17 @@
 # 2.0 go-live checklist
 
-> Documentation snapshot from [docs/GO_LIVE_2.0.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/GO_LIVE_2.0.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/GO_LIVE_2.0.md) for updates.
+> Documentation snapshot from [docs/GO_LIVE_2.0.md](https://github.com/DasCondor/kubefactory/blob/141668d8ea5432c5cd8459f4956f5495c4bee177/docs/GO_LIVE_2.0.md) at commit [`141668d`](https://github.com/DasCondor/kubefactory/commit/141668d8ea5432c5cd8459f4956f5495c4bee177). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/GO_LIVE_2.0.md) for updates.
 
 
-<sub>[KubeFactory](https://github.com/DasCondor/kubefactory/wiki/Home) · [All docs](https://github.com/DasCondor/kubefactory/wiki/Documentation-Index#-docs-by-topic) · [2.0.0-beta.2 pre-release](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.2) · [Known limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations)</sub>
+<sub>[KubeFactory](https://github.com/DasCondor/kubefactory/wiki/Home) · [All docs](https://github.com/DasCondor/kubefactory/wiki/Documentation-Index#-docs-by-topic) · [2.0.0-beta.3 pre-release](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.3) · [Known limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations)</sub>
 
 What stands between the published beta and a stable 2.0.0. Status words as in
 [FEATURE_PARITY.md](https://github.com/DasCondor/kubefactory/wiki/Feature-Parity): **verified live**, **verified in
 simulation**, **not tested**, **unsupported**.
 
-**Where things stand (2026-11-15):** `2.0.0-beta.2` is published as a
-pre-release with Windows, Linux and macOS packages, checksums and
-build-provenance attestations. `main` has fixes the beta does not have (see
-the Unreleased section of [CHANGELOG.md](https://github.com/DasCondor/kubefactory/wiki/Changelog)), among them a crash
-when switching away from a KubeFactory server.
+**Where things stand (2026-11-17):** `2.0.0-beta.3` is the Windows, Linux and
+macOS pre-release with the new startup menu, mobile fixes and Media Suite
+updates. See [CHANGELOG.md](https://github.com/DasCondor/kubefactory/wiki/Changelog) for the release history.
 
 Each item says what "done" looks like and what it needs. "Here" means it can
 be done on the development machine with throw-away infrastructure; anything

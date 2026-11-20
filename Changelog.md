@@ -1,11 +1,35 @@
 # Changelog
 
-> Documentation snapshot from [docs/CHANGELOG.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/CHANGELOG.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/CHANGELOG.md) for updates.
+> Documentation snapshot from [docs/CHANGELOG.md](https://github.com/DasCondor/kubefactory/blob/141668d8ea5432c5cd8459f4956f5495c4bee177/docs/CHANGELOG.md) at commit [`141668d`](https://github.com/DasCondor/kubefactory/commit/141668d8ea5432c5cd8459f4956f5495c4bee177). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/CHANGELOG.md) for updates.
 
 
-<sub>[KubeFactory](https://github.com/DasCondor/kubefactory/wiki/Home) · [All docs](https://github.com/DasCondor/kubefactory/wiki/Documentation-Index#-docs-by-topic) · [2.0.0-beta.2 pre-release](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.2) · [Known limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations)</sub>
+<sub>[KubeFactory](https://github.com/DasCondor/kubefactory/wiki/Home) · [All docs](https://github.com/DasCondor/kubefactory/wiki/Documentation-Index#-docs-by-topic) · [2.0.0-beta.3 pre-release](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.3) · [Known limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations)</sub>
 
 ## Unreleased
+
+### Added
+
+- The Connection Whiteboard is in every demo world, not only the Docker media
+  lab: the Kubernetes cluster, Home Assistant, Dev containers and Media suite
+  demos open it from the pause menu (Connection whiteboard; Whiteboard on
+  phones) and from Network and shared data. Home Assistant and Dev containers
+  gained their simulated routes (MQTT, Z-Wave, Matter, Frigate, voice and
+  recorder; Git, CI, BuildKit, registry, caches and artifacts), so they also
+  show pipes in the factory. Replicas get their own card positions, so cards no
+  longer stack on top of each other.
+
+### Fixed
+
+- The Krew hold their tools properly. Gauge's, Blueprint's and every Foreman's
+  tablet floated 18 cm in front of the hand on a small bracket; it now sits in
+  the fist, fingers over its lower edge, at all three detail levels. The LM
+  Studio Foreman's laptop rests on the fingers instead of hovering above them.
+  In the browser's Standard preset, Foreman holds his tablet at the hand, Bob's
+  wrench hangs from his fist and his cane's handle is in his hand, and Blueprint
+  holds its board with both hands. `tools/fix_held_items.py --check` reports any
+  prop that floats again.
+
+## 2.0.0-beta.3 (2026-11-17)
 
 ### Added
 
@@ -49,6 +73,14 @@
 
 ### Fixed
 
+- Startup shows the KubeFactory menu. The browser lets players pick a graphics
+  preset and shows loading progress before the demo opens.
+- Phone menus keep Back and Close within reach, with shortcuts to demos,
+  settings, dashboards and network views. The dashboard picker starts with the
+  complete list and accepts input from the phone keyboard on the web.
+- The browser fits the canvas, HUD, held tools and touch controls to the phone
+  viewport, including after rotation. Large scenes use single-threaded culling
+  in the Godot 4.3 web build.
 - VPN pipes enter labeled ports on the factory side of the Internet Output
   station. One WWW outlet leaves from the public side. The VPN panel lists each
   gateway's apps and can trace one, several, or all gateways in the factory.

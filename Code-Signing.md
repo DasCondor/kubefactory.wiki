@@ -1,6 +1,6 @@
 # Code signing
 
-> Documentation snapshot from [docs/CODE_SIGNING.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/CODE_SIGNING.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/CODE_SIGNING.md) for updates.
+> Documentation snapshot from [docs/CODE_SIGNING.md](https://github.com/DasCondor/kubefactory/blob/141668d8ea5432c5cd8459f4956f5495c4bee177/docs/CODE_SIGNING.md) at commit [`141668d`](https://github.com/DasCondor/kubefactory/commit/141668d8ea5432c5cd8459f4956f5495c4bee177). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/CODE_SIGNING.md) for updates.
 
 
 <sub>[KubeFactory](https://github.com/DasCondor/kubefactory/wiki/Home) · [All docs](https://github.com/DasCondor/kubefactory/wiki/Documentation-Index#-docs-by-topic) · [2.0.0-beta.2 pre-release](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.2) · [Known limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations)</sub>
@@ -40,7 +40,7 @@ This applies once SignPath Foundation has approved the project.
 2. On SignPath: add the predefined **GitHub.com** trusted build system and
    link it to the project; create the project (slug `kubefactory`) and a
    signing policy (slug `release-signing`) that needs manual approval; paste
-   [`.signpath/artifact-configuration.xml`](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/.signpath/artifact-configuration.xml)
+   [`.signpath/artifact-configuration.xml`](https://github.com/DasCondor/kubefactory/blob/141668d8ea5432c5cd8459f4956f5495c4bee177/.signpath/artifact-configuration.xml)
    as the project's artifact configuration; install the SignPath GitHub App on
    the repository.
 3. On GitHub (Settings > Secrets and variables > Actions):

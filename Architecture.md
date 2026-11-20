@@ -1,6 +1,6 @@
 # Architecture
 
-> Documentation snapshot from [docs/ARCHITECTURE.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/docs/ARCHITECTURE.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/ARCHITECTURE.md) for updates.
+> Documentation snapshot from [docs/ARCHITECTURE.md](https://github.com/DasCondor/kubefactory/blob/141668d8ea5432c5cd8459f4956f5495c4bee177/docs/ARCHITECTURE.md) at commit [`141668d`](https://github.com/DasCondor/kubefactory/commit/141668d8ea5432c5cd8459f4956f5495c4bee177). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/ARCHITECTURE.md) for updates.
 
 
 <sub>[KubeFactory](https://github.com/DasCondor/kubefactory/wiki/Home) · [All docs](https://github.com/DasCondor/kubefactory/wiki/Documentation-Index#-docs-by-topic) · [2.0.0-beta.2 pre-release](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.2) · [Known limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations)</sub>
@@ -77,7 +77,7 @@ If it does not exit within 15 seconds, the game terminates its child process.
 | `files.go` | `files.mounts`, `files.list`, `files.read` |
 | `forward.go` | `kube.forward`, `kube.forward_stop` |
 | `browser.go` | `browser.find`, `open`, `close`, `rate`, `navigate`, `input` |
-| `komodo.go` | `komodo.list`, `save`, `remove`, `test`, `state`: Komodo Core, read requests only (a fixed list), key and secret sealed |
+| `komodo.go` | `komodo.list`, `save`, `remove`, `test`, `state`, `logs`: Komodo Core, read requests only (a fixed list), key and secret sealed |
 | `ai.go` | `ai.list`, `save`, `remove`, `test`, `ask`: Foreman's AI providers (OpenAI-compatible and Claude APIs). Keys sealed like provider tokens; cloud consent; bounded, no redirects, no retries |
 | `providers.go` | `provider.list`, `save`, `remove`, `test`, `link`; `grafana.dashboards`, `panels`, `link`; `tautulli.activity`. Tokens sealed in `provider_seal_windows.go` |
 
