@@ -1,12 +1,14 @@
 # KubeFactory server
 
-> Documentation snapshot from [docs/SERVER.md](https://github.com/DasCondor/kubefactory/blob/141668d8ea5432c5cd8459f4956f5495c4bee177/docs/SERVER.md) at commit [`141668d`](https://github.com/DasCondor/kubefactory/commit/141668d8ea5432c5cd8459f4956f5495c4bee177). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/SERVER.md) for updates.
+> Documentation snapshot from [docs/SERVER.md](https://github.com/DasCondor/kubefactory/blob/eae9ad80cc657994ae49861c8c3d4482400b8f8c/docs/SERVER.md) at commit [`eae9ad8`](https://github.com/DasCondor/kubefactory/commit/eae9ad80cc657994ae49861c8c3d4482400b8f8c). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/SERVER.md) for updates.
 
 
 <sub>[KubeFactory](https://github.com/DasCondor/kubefactory/wiki/Home) · [All docs](https://github.com/DasCondor/kubefactory/wiki/Documentation-Index#-docs-by-topic) · [2.0.0-beta.2 pre-release](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.2) · [Known limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations)</sub>
 
 Run KubeFactory once as a **server** next to your cluster or Docker engine;
-everyone else connects to it like a game client. Players never hold a
+everyone else connects to it like a game client. To keep it running on its own,
+and players connected while Docker or Kubernetes restart, install the
+[host service](https://github.com/DasCondor/kubefactory/wiki/Host-Service). Players never hold a
 kubeconfig, a Docker socket or any other credential: the server owns the
 connection and checks every request.
 

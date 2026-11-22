@@ -2,6 +2,14 @@
 
 > Documentation snapshot from [README.md](https://github.com/DasCondor/kubefactory/blob/20d7c81ccd79febe89ea1a9990c84d230ebbfffe/README.md) at commit [`20d7c81`](https://github.com/DasCondor/kubefactory/commit/20d7c81ccd79febe89ea1a9990c84d230ebbfffe). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/README.md) for updates.
 
+## New since this snapshot
+
+| Topic | Read |
+|---|---|
+| Set up a Docker host or Kubernetes cluster from nothing (Docker Desktop, kind, k3s) | [Clean slate](https://github.com/DasCondor/kubefactory/wiki/Clean-Slate) · [limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations#clean-slate) |
+| The host service: a server that stays online while Docker or Kubernetes restart | [Host service](https://github.com/DasCondor/kubefactory/wiki/Host-Service) · [limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations#host-service) |
+| The connection whiteboard: isometric, 2D and card views, with tour videos | [Connection whiteboard](https://github.com/DasCondor/kubefactory/wiki/Connection-Whiteboard) |
+
 ## 📚 Docs by topic
 
 | Topic | Read |

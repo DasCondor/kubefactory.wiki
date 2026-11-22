@@ -1,6 +1,6 @@
 # Known limitations (2.0)
 
-> Documentation snapshot from [docs/KNOWN_LIMITATIONS.md](https://github.com/DasCondor/kubefactory/blob/141668d8ea5432c5cd8459f4956f5495c4bee177/docs/KNOWN_LIMITATIONS.md) at commit [`141668d`](https://github.com/DasCondor/kubefactory/commit/141668d8ea5432c5cd8459f4956f5495c4bee177). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/KNOWN_LIMITATIONS.md) for updates.
+> Documentation snapshot from [docs/KNOWN_LIMITATIONS.md](https://github.com/DasCondor/kubefactory/blob/eae9ad80cc657994ae49861c8c3d4482400b8f8c/docs/KNOWN_LIMITATIONS.md) at commit [`eae9ad8`](https://github.com/DasCondor/kubefactory/commit/eae9ad80cc657994ae49861c8c3d4482400b8f8c). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/KNOWN_LIMITATIONS.md) for updates.
 
 
 <sub>[KubeFactory](https://github.com/DasCondor/kubefactory/wiki/Home) · [All docs](https://github.com/DasCondor/kubefactory/wiki/Documentation-Index#-docs-by-topic) · [2.0.0-beta.2 pre-release](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.2) · [Known limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations)</sub>
@@ -67,6 +67,22 @@ What still has to happen before 2.0.0 is in [GO_LIVE_2.0.md](https://github.com/
   available (it needs `exec`), and neither are logs' follow mode or any action.
 - Read-only for another host is switched on when you connect; turning it off
   from the Esc menu is your choice, and only the proxy makes it binding.
+
+## Check from here
+
+- It checks from **this computer** only. A LAN or VLAN binding is shown with
+  the command to run from a client on that network; the game does not check
+  from other machines.
+- On Windows, a connection to a closed port is not reported as refused by the
+  engine: it times out after 3 seconds, and the result says a closed and a
+  firewalled port look the same from here. Linux and macOS report the refusal.
+- UDP is never checked: no reply cannot be told from a closed port.
+- HTTP is a single `HEAD /` request; only the status line is read.
+- A remote Docker engine's loopback and wildcard bindings are not checked:
+  they are on the other machine. Kubernetes Service and node ports are not
+  checked: the game does not read node addresses.
+- The browser build cannot open connections, so it offers only the demo
+  worlds' simulated check.
 
 ## Komodo
 
@@ -165,6 +181,59 @@ What still has to happen before 2.0.0 is in [GO_LIVE_2.0.md](https://github.com/
   program running with your rights: trust only plugins you have read. Plugins
   cannot draw their own models or screens; their machines use the standard
   ones. Plugins are not available in the browser build.
+
+## Host service
+
+- **Verified live** on Windows with Docker Desktop: kf-host creates the server
+  container. When the container is stopped or removed, a signed-in game stays
+  connected, is told the server is restarting, has its actions refused, and gets
+  live data again after kf-host brings the server back.
+- **Verified with real installs** on a throw-away Ubuntu machine (a privileged
+  container running systemd): the systemd unit with the k3s source served the
+  cluster to a client, and the server answered again within seconds after
+  Docker and k3s were restarted. On Windows, the kubeconfig source over kind's
+  Docker network served a kind cluster (kf-host in the foreground).
+- **Not tested:** restarting Docker Desktop itself, installing the Windows
+  service (needs an administrator PowerShell), the Docker source inside the
+  container, `wss://` on the access point, arm64, and the release workflow's
+  image push.
+- **Docker Desktop** runs only while someone is signed in to Windows, so the
+  server is down until then. The access point is still up, and the server
+  starts when Docker does.
+- **Each node is its own server:** there is no shared state or automatic
+  failover between nodes. Tokens can be shared by copying `server-tokens.json`.
+- **Kubeconfigs with exec auth helpers** do not work inside the container.
+
+## Clean slate
+
+- **Verified live** on Windows: the machine check, the wizard at desktop and
+  phone sizes, and the Windows script's plan for every target (`-Plan`). A
+  real run of `-Target kind` made a kind cluster on Docker Desktop in a normal
+  PowerShell, a second run found everything in place, and the game found the
+  new context, connected (read only) and built its factory
+  (`tests/live/clean_slate_kind_test.gd`). The winget packages the script
+  installs (Docker.DockerDesktop, Kubernetes.kubectl, Kubernetes.kind) exist.
+- **Verified with real installs** on a throw-away Ubuntu 24.04 machine
+  (a privileged container running systemd): the Linux script installed Docker
+  Engine from get.docker.com, kubectl and kind with their checksums checked,
+  a kind cluster, and k3s from get.k3s.io, then the host service as a real
+  systemd unit with the k3s source. A client signed in through the access
+  point and saw the k3s cluster, and again after Docker and k3s were
+  restarted.
+- **Verified live, Windows host service with kind:** kf-host (in the
+  foreground, with the settings `install-host.ps1 -Source kube -Network kind`
+  writes) ran the server on kind's Docker network with kind's internal
+  kubeconfig, and a client saw the kind cluster through the access point.
+- **Not tested:** installing WSL 2 or Docker Desktop (already on the test
+  machine; uninstalling them would break it, and Windows Home has no sandbox),
+  winget installing kubectl or kind, k3s inside a WSL distribution (all WSL
+  distributions share one network with Docker Desktop, so it was not tried on
+  this machine), Docker Desktop's Kubernetes (turning it on changes Docker
+  Desktop's settings), and the Windows service install itself (needs an
+  administrator PowerShell).
+- **Docker Desktop's Kubernetes and systemd in WSL** are switched on by you;
+  the script waits or tells you how.
+- **macOS** is not covered. The game offers the Windows and Linux scripts there.
 
 ## By design, for now
 

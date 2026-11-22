@@ -1,6 +1,6 @@
 # Contributing to KubeFactory
 
-> Documentation snapshot from [CONTRIBUTING.md](https://github.com/DasCondor/kubefactory/blob/141668d8ea5432c5cd8459f4956f5495c4bee177/CONTRIBUTING.md) at commit [`141668d`](https://github.com/DasCondor/kubefactory/commit/141668d8ea5432c5cd8459f4956f5495c4bee177). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/CONTRIBUTING.md) for updates.
+> Documentation snapshot from [CONTRIBUTING.md](https://github.com/DasCondor/kubefactory/blob/eae9ad80cc657994ae49861c8c3d4482400b8f8c/CONTRIBUTING.md) at commit [`eae9ad8`](https://github.com/DasCondor/kubefactory/commit/eae9ad80cc657994ae49861c8c3d4482400b8f8c). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/CONTRIBUTING.md) for updates.
 
 
 <sub>[KubeFactory](https://github.com/DasCondor/kubefactory/wiki/Home) · [All docs](https://github.com/DasCondor/kubefactory/wiki/Documentation-Index#-docs-by-topic) · [2.0.0-beta.2 pre-release](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.2) · [Known limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations)</sub>
@@ -96,7 +96,7 @@ engine\Godot_v4.3-stable_win64_console.exe --path . --rendering-method gl_compat
 
 The second line is the renderer the browser build uses; check both when you
 change anything visible. These tests need a graphical desktop. More test
-commands are in the [README](https://github.com/DasCondor/kubefactory/wiki/Getting-Started#-run-from-source).
+commands are in the [README](https://github.com/DasCondor/kubefactory/wiki/Home#-run-from-source).
 
 Some tests in `tests/live/` and `tools\live-test.ps1` use real infrastructure.
 Read the specific test and its prerequisites before running it; use disposable
@@ -134,7 +134,10 @@ requests are checked against them:
 3. Push your branch to your fork or this repository and open a pull request
    against `main`. Follow the pull request template: explain what and why,
    report the exact tests and platforms used, and clearly say what was not
-   tested. Include simulation screenshots for visible changes.
+   tested. Include simulation screenshots for visible changes. A major
+   visible change also refreshes its tour video and GIF: re-run
+   `tools\record-tour.ps1 <tour>` (add a tour in `scripts/main.gd` for a new
+   feature) and commit the new `docs/wiki/media` files.
 4. Respond to review feedback and push follow-up commits to the same branch.
    Do not publish release tags as part of a contribution.
 

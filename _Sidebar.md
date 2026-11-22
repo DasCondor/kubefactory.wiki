@@ -4,6 +4,7 @@
 - [Overview](Overview)
 - [Getting started](Getting-Started)
 - [Connections](Connections)
+- [Clean slate](Clean-Slate)
 - [Factory and controls](Factory-and-Controls)
 
 **Visual guides**
@@ -25,6 +26,7 @@
 - [Teams](Teams)
 - [Administration](Administration)
 - [Server mode](Server-Mode)
+- [Host service](Host-Service)
 - [Docker hosts](Docker-Hosts)
 - [Security](Security)
 - [Known limitations](Known-Limitations)

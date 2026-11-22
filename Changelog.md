@@ -1,6 +1,6 @@
 # Changelog
 
-> Documentation snapshot from [docs/CHANGELOG.md](https://github.com/DasCondor/kubefactory/blob/141668d8ea5432c5cd8459f4956f5495c4bee177/docs/CHANGELOG.md) at commit [`141668d`](https://github.com/DasCondor/kubefactory/commit/141668d8ea5432c5cd8459f4956f5495c4bee177). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/CHANGELOG.md) for updates.
+> Documentation snapshot from [docs/CHANGELOG.md](https://github.com/DasCondor/kubefactory/blob/eae9ad80cc657994ae49861c8c3d4482400b8f8c/docs/CHANGELOG.md) at commit [`eae9ad8`](https://github.com/DasCondor/kubefactory/commit/eae9ad80cc657994ae49861c8c3d4482400b8f8c). Check the [current source](https://github.com/DasCondor/kubefactory/blob/main/docs/CHANGELOG.md) for updates.
 
 
 <sub>[KubeFactory](https://github.com/DasCondor/kubefactory/wiki/Home) · [All docs](https://github.com/DasCondor/kubefactory/wiki/Documentation-Index#-docs-by-topic) · [2.0.0-beta.3 pre-release](https://github.com/DasCondor/kubefactory/releases/tag/v2.0.0-beta.3) · [Known limitations](https://github.com/DasCondor/kubefactory/wiki/Known-Limitations)</sub>
@@ -8,6 +8,40 @@
 ## Unreleased
 
 ### Added
+
+- **The connection board is an isometric diagram.** The whiteboard panel
+  draws every endpoint as a rounded pastel tile with its app icon and name on
+  grid paper, and every route as a line along the grid with one right-angle
+  turn, an arrowhead and a dot moving while it carries traffic. Selecting a
+  tile lifts it, fades what is unrelated, and puts a callout on each of its
+  routes saying what it carries (HTTPS, Metrics, Storage mount, LAN · down).
+  **View: 2D** shows the same board from straight above, with the same layout
+  and selection; **View: Cards** keeps the card board. Drag the paper to pan,
+  wheel or pinch to zoom, drag a tile to move it. On phones Fit board keeps
+  tiles readable and the board fits the screen. The table in the factory keeps
+  its machine look. A tour video and GIF are in the wiki
+  (docs/wiki/Connection-Whiteboard.md); `tools/record-tour.ps1` records them.
+
+- **Clean slate**: set up a Docker host or a Kubernetes cluster from nothing.
+  It opens from the start menu, the game menu and Switch cluster. The game
+  checks what is on the machine (read only), you pick a Docker host, Docker
+  Desktop's Kubernetes, kind or k3s, and it lists the steps still to do. It
+  saves its install script (`install-kubefactory.ps1` for Windows,
+  `install-kubefactory.sh` for Linux) and gives you the command to run as
+  administrator. The scripts show their plan and ask first, skip what is
+  already there, never elevate themselves, and can finish with the host
+  service. Releases publish both scripts. The wizard fits phone screens. See
+  docs/CLEAN_SLATE.md.
+
+- **Host service (high availability)**, a new deployment type beside desktop,
+  server mode and the browser demo. kf-host installs as a Windows service or a
+  systemd unit. Every 30 seconds it checks that the KubeFactory server container
+  is running and accepting connections, and creates, starts or restarts it. Its
+  access point keeps players connected while the container, Docker or
+  Kubernetes restart: the game shows the last state and says the server is
+  restarting, and actions are refused until it is back. It comes with a server
+  container image, installers for Windows and Linux (demo, Docker, kubeconfig or
+  k3s source) and release builds. See docs/HOST_SERVICE.md.
 
 - The Connection Whiteboard is in every demo world, not only the Docker media
   lab: the Kubernetes cluster, Home Assistant, Dev containers and Media suite
@@ -18,7 +52,56 @@
   show pipes in the factory. Replicas get their own card positions, so cards no
   longer stack on top of each other.
 
+- The Docker media lab's gathering node can use Prowlarr instead of Jackett:
+  set `indexer` in `media-lab.json`, or press **Use Prowlarr instead** in the
+  Docker media lab menu (the demo world restarts). Sonarr and Radarr search
+  through Prowlarr, Prowlarr pushes its indexers into them, it has its own
+  config volume, and it reaches the internet only through Gluetun.
+- Ports and readiness can be narrowed by scope (external and host,
+  loopback, internal), host and network, and each port names its host and
+  networks. On Docker, each network's driver is read (`docker network ls`), so
+  a container on a macvlan or ipvlan network shows its ports at its own LAN
+  address, marked "listener unverified" since nothing is published; host
+  networking and shared container networks are named as the mode.
+- **Check from here** in Ports and readiness: on request, one binding is
+  checked from this computer. It reports when, the TCP result (connected,
+  refused, timed out) and, separately, whether HTTP answered. UDP stays
+  unknown. For a LAN or VLAN binding it gives the command to repeat the check
+  from a client on that network. Every check is in the audit log. The demo
+  worlds simulate it; the browser build offers only the simulated check. On
+  Windows a closed port times out rather than being refused, and the result
+  says a closed and a firewalled port look the same from here.
+- The Docker media lab shows file sync and library import as separate
+  activity rows: what starts each (change-driven sync, manual import), its
+  current state, when one last completed, and the files and bytes completed in
+  the last 15 minutes, hour or 24 hours. Simulated.
+- **Role blocks.** Workloads can be drawn as a block shaped by what they
+  do instead of a machine: app (glass front), worker (vents), storage (drive
+  bays), gateway (arrows), reporting (a gauge) or generic, with the role
+  written on the front, so it reads without colour. The role is guessed from
+  the image and name and can be changed per workload in its panel. Switch in
+  **Esc → Workloads** (or **Role blocks for workloads** on phones). Only the
+  look changes: IDs, panels and dashboards stay the same. LiveView pages show
+  on an app block's glass; blocks have no door, interior or container list
+  display.
+- **The connection board is 3D.** Every container (and in the media lab every
+  volume and outside destination) is a role block on a floor, every route an
+  arcing pipe in its kind's colour with an arrow and a moving dot while it
+  carries traffic. Selecting a block brightens its own pipes. Mouse: drag to
+  turn, wheel to zoom, right-drag to pan, drag a block to move it. Phones: one
+  finger turns, pinch zooms, two fingers move, tap selects, double-tap opens
+  the block's files, and the less used buttons sit under **More...** so the
+  board gets the screen. **Flat view** keeps the 2D board; each view saves its
+  own layout. (Now the isometric diagram, above.)
+- Every demo world has a **connection board table** in the factory with the
+  same board in miniature ([E] opens it); it follows the 3D board's saved
+  layout. It replaces the media lab's flat board on a wall.
+
 ### Fixed
+
+- On phones, the whiteboard's **More...** list (Save whiteboard, Spider
+  layout, Edit / export YAML, ...) did nothing: it called buttons that had
+  already been removed. It now runs their actions.
 
 - The Krew hold their tools properly. Gauge's, Blueprint's and every Foreman's
   tablet floated 18 cm in front of the hand on a small bracket; it now sits in
